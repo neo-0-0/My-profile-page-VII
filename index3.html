@@ -1,0 +1,29 @@
+<!<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3: Event Propagation Demo</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+    <h1>Event Propagation Demo</h1>
+    <p>Open your browser console (F12) to see bubbling in action!</p>
+
+    <div id="outer" class="box">
+        Outer Div
+        <div id="middle" class="box">
+            Middle Div
+            <div id="inner" class="box">
+                Inner Div
+                <br>
+                <button id="normal-btn">Normal Button (Bubbles)</button>
+                <button id="stop-btn">Stop Propagation Button</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script3.js"></script>
+</body>
+</html>
